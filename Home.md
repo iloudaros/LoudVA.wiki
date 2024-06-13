@@ -4,5 +4,5 @@ This is a thesis written by Ioannis Loudaros and supervised by Georgios Zervakis
 Below you can navigate to any of the sections of the wiki.
 
 ## Table of Contents
-- [Introduction](Introduction.md)
-- [System Architecture](System_Architecture.md)
+- [Introduction](https://github.com/iloudaros/LoudVA/wiki/Introduction)
+- [System Architecture](./System_Architecture.md)
